@@ -26,3 +26,8 @@ under 1 MiB.
 ## License
 
 MIT — see `LICENSE`.
+
+
+[![make.fun](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf.svg)](https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf)
+![rank](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf/xtractea/cat-bakery-1226b/rank.svg)
+![reward](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf/xtractea/cat-bakery-1226b/reward.svg)
